@@ -83,6 +83,66 @@ Slicers, Filters & Drillthrough	10
 Optional Features	5
 Total	50
 
++-------------------------+
+|    1. DATA SOURCES      |
++-------------------------+
+|  [Students.csv]         |
+|  [Scores.csv]           |
+|  [Attendance.csv]       |
+|  [Behavior.csv]         |
++------------+------------+
+             |
+             v
++-------------------------+
+| 2. DATA CLEANING        |
+|    (Power Query)        |
++-------------------------+
+| - Remove Duplicates     |
+| - Fix Data Types        |
+| - Handle Nulls          |
+| - Create Date Table     |
++------------+------------+
+             |
+             v
++-------------------------+
+|    3. DATA MODELING     |
++-------------------------+
+|      (Students)         |
+|       /   |   \         |
+|      v    v    v        |
+| [Scores] [Attend] [Behav]|
+|  (Star Schema Setup)    |
++------------+------------+
+             |
+             v
++-------------------------+
+|   4. DAX CALCULATIONS   |
++-------------------------+
+| - % Score & Avg Score   |
+| - Attendance %          |
+| - Behavior Count        |
+| - Performance Category  |
++------------+------------+
+             |
+             v
++-------------------------+
+| 5. VISUALIZATIONS & UI  |
++-------------------------+
+| - Bar & Line Charts     |
+| - Donut Chart           |
+| - KPI Cards & Tables    |
+| - Slicers & Drillthrough|
++------------+------------+
+             |
+             v
++-------------------------+
+|  6. FINAL DELIVERABLES  |
++-------------------------+
+| - .pbix Dashboard File  |
+| - Mobile Layout         |
+| - Insights Document     |
++-------------------------+
+
 Example insight: Students with attendance below 75% show a significantly lower average score in Mathematics compared to other subjects.
 
 Example insight: Positive behavior is strongly correlated with High-performance categories.
