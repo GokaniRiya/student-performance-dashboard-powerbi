@@ -1,4 +1,5 @@
 Student Performance Dashboard – Academic & Behavioral Insights
+
 Project Overview
 This project involves creating an interactive Power BI Dashboard designed to analyze student academic performance, attendance, and behavioral patterns. By consolidating multiple datasets (Students, Scores, Attendance, and Behavior), the dashboard provides a holistic view of student well-being and academic success across different grades, subjects, and terms.
 
