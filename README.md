@@ -83,6 +83,12 @@ Slicers, Filters & Drillthrough	10
 Optional Features	5
 Total	50
 
+Example insight: Students with attendance below 75% show a significantly lower average score in Mathematics compared to other subjects.
+
+Example insight: Positive behavior is strongly correlated with High-performance categories.
+
+Example insight: Section A shows a consistent upward trend in performance across Term 1 to Term 3.
+
 +-------------------------+
 |    1. DATA SOURCES      |
 +-------------------------+
@@ -142,9 +148,3 @@ Total	50
 | - Mobile Layout         |
 | - Insights Document     |
 +-------------------------+
-
-Example insight: Students with attendance below 75% show a significantly lower average score in Mathematics compared to other subjects.
-
-Example insight: Positive behavior is strongly correlated with High-performance categories.
-
-Example insight: Section A shows a consistent upward trend in performance across Term 1 to Term 3.
